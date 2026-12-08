@@ -644,6 +644,7 @@ Tools submitted by the community via PR land here first. An entry gets promoted 
 - [Model Ruler — Agent Loop Cost Calculator](https://modelruler.dev/use/agent-loop-cost-calculator/) - Free, formula-based cost-per-successful-task calculator using loop depth, tokens, and task success rate.
 - [Mydentify AI Model Cost Calculator](https://mydentify.com/tools/ai-model-cost-calculator) - Compare monthly AI API costs by request volume, token sizes, and prompt caching.
 - [Slancha eval cost playbook](https://github.com/SlanchaAI/eval-cost-playbook) - Free CC BY guide to cheaper evals: adaptive stopping, subset estimation, cascaded judges, caching.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway with per-key and project spend caps and request-level cost logs.
 
 ---
 
