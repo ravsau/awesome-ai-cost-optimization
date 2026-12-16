@@ -644,6 +644,7 @@ Tools submitted by the community via PR land here first. An entry gets promoted 
 - [Model Ruler — Agent Loop Cost Calculator](https://modelruler.dev/use/agent-loop-cost-calculator/) - Free, formula-based cost-per-successful-task calculator using loop depth, tokens, and task success rate.
 - [Mydentify AI Model Cost Calculator](https://mydentify.com/tools/ai-model-cost-calculator) - Compare monthly AI API costs by request volume, token sizes, and prompt caching.
 - [Slancha eval cost playbook](https://github.com/SlanchaAI/eval-cost-playbook) - Free CC BY guide to cheaper evals: adaptive stopping, subset estimation, cascaded judges, caching.
+- [LLM Price Index](https://truescaleai.ai/llm-price-index) - Monthly standard API prices for 24 models from 6 providers, with cost per 1,000 typical requests; CSV/JSON, CC BY 4.0.
 
 ---
 
