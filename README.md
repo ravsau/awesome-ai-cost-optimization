@@ -291,6 +291,7 @@ Agents multiply costs because they loop. Efficient agent design is cost design. 
 - [LangSmith](https://smith.langchain.com/) - Trace and monitor agent costs per run.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Observability for AI agents; cost per agent run.
 - [LiteLLM agent iteration budgets](https://docs.litellm.ai/docs/a2a_iteration_budgets) - Step caps for agent loops.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 **Key insight:** An unoptimized agent can burn $5–50 per run. Set token budgets at the platform layer, use smaller models for tool selection, cap iterations, and add a loop detector — a hash of the last tool call catches an infinite loop on iteration two.
 
