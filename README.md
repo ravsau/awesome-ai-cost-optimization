@@ -648,6 +648,7 @@ Tools submitted by the community via PR land here first. An entry gets promoted 
 - [GPU Desk](https://gpudesk.in) - Rupee price per GPU-hour at 23 providers, India and abroad, read every 6 hours, cheapest first; CC BY CSV.
 - [gpucompare.com](https://gpucompare.com) - Cloud GPU prices from 29 providers, refreshed every 5 minutes; full-bill estimator and MCP server. Operated by Sesterce.
 - [LLM Price Index](https://truescaleai.ai/llm-price-index) - Monthly standard API prices for 24 models from 6 providers, with cost per 1,000 typical requests; CSV/JSON, CC BY 4.0.
+- [Facet GPU server calculator](https://facetcompute.com/gpu-calculator/buy-or-rent/) - Compares buying and renting a GPU server, including running costs and delayed billing.
 
 ---
 
