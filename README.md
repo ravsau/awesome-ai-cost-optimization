@@ -54,7 +54,6 @@ The short version — what to do, in what order:
 - [Suggested Reading](#suggested-reading)
 - [Articles, Papers, and Talks](#articles-papers-and-talks)
 - [Related Lists](#related-lists)
-- [Tools](#tools)
 - [Community Tools](#community-tools)
 
 ---
@@ -403,37 +402,6 @@ Other curated lists adjacent to this one. Pull from them for deeper coverage of 
 - [Awesome-LLM-Compression](https://github.com/HuangOwen/Awesome-LLM-Compression) - Quantization, pruning, distillation, prompt compression.
 - [Awesome-AI-Model-Routing](https://github.com/Not-Diamond/awesome-ai-model-routing) - The canonical routing list.
 
-## Tools
-
-Open source tools for AI cost management and the cloud infrastructure underneath it.
-
-| Tool | What It Does | License |
-|------|-------------|---------|
-| [LiteLLM](https://github.com/BerriAI/litellm) | Unified LLM proxy with spend tracking and budgets | MIT |
-| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | AI gateway: governance, cost controls, MCP | Apache 2.0 |
-| [Bifrost](https://github.com/maximhq/bifrost) | High-throughput Go gateway with hierarchical budgets | Apache 2.0 |
-| [Langfuse](https://github.com/langfuse/langfuse) | Open source LLM cost analytics | MIT |
-| [Opik](https://github.com/comet-ml/opik) | LLM trace and project cost analytics | Apache 2.0 |
-| [OpenLIT](https://github.com/openlit/openlit) | OTel LLM, Bedrock, and GPU cost telemetry | Apache 2.0 |
-| [Helicone](https://github.com/Helicone/helicone) | LLM observability + Rust gateway | Apache 2.0 |
-| [OpenMeter](https://github.com/openmeterio/openmeter) | Usage/token metering for AI billing | Apache 2.0 |
-| [OpenCost](https://github.com/opencost/opencost) | Kubernetes and vLLM cost allocation | Apache 2.0 |
-| [Infracost](https://github.com/infracost/infracost) | Pre-deployment AWS and cloud cost checks | Apache 2.0 |
-| [Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian) | AWS waste-remediation policy engine | Apache 2.0 |
-| [Karpenter](https://github.com/aws/karpenter-provider-aws) | EKS node provisioning and consolidation | Apache 2.0 |
-| [ccusage](https://github.com/ryoppippi/ccusage) | Local coding-agent spend reports | MIT |
-| [GPTCache](https://github.com/zilliztech/GPTCache) | Semantic cache for LLM responses | MIT |
-| [promptfoo](https://github.com/promptfoo/promptfoo) | Eval prompts/models on your data with cost matrix | MIT |
-| [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) | Eval framework for LLMs and agents | MIT |
-| [LLMLingua](https://github.com/microsoft/LLMLingua) | Prompt compression up to 20x | MIT |
-| [tokencost](https://github.com/AgentOps-AI/tokencost) | Pre-call $ estimation for 400+ LLMs | MIT |
-| [vLLM](https://github.com/vllm-project/vllm) | High-throughput serving | Apache 2.0 |
-| [SGLang](https://github.com/sgl-project/sglang) | RadixAttention serving + quantization | Apache 2.0 |
-| [SkyPilot](https://github.com/skypilot-org/skypilot) | Cheapest-cloud GPU orchestrator | Apache 2.0 |
-| [Unsloth](https://github.com/unslothai/unsloth) | Fast, low-VRAM fine-tuning/distillation | Apache 2.0 |
-| [FastEmbed](https://github.com/qdrant/fastembed) | CPU-friendly quantized embeddings | Apache 2.0 |
-| [Ollama](https://ollama.com/) | Local model inference | MIT |
-
 ## Community Tools
 
 Tools submitted by the community via PR land here first. An entry gets promoted into the curated sections above once it proves out — real adoption, active maintenance, numbers people can verify. Same bar as everything else: it must help someone cut or measure AI spend.
@@ -477,7 +445,6 @@ Maintained by [Saurav Sharma](https://linkedin.com/in/saurav-sharma-cloud) — e
 
 - Want this run against your real billing data, with a ranked fix list and dollar figures? That's the [AI Cost Audit](https://cloudyeti.io). Start with a [free 30-minute call](https://cloudyeti.io/chat).
 - YouTube: [@CloudYeti](https://www.youtube.com/@CloudYeti)
-- Want your tool in front of this audience? See [SPONSORS.md](SPONSORS.md).
 
 ---
 
