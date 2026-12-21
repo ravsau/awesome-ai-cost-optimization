@@ -16,7 +16,7 @@ Thanks for contributing. The goal is simple: help teams spend less on AI without
 - Generic "AI tips" articles without cost data
 - Tools that don't directly relate to cost optimization
 - Paywalled content (resources should be accessible)
-- Another token-price or GPU-price calculator that does the same thing as one already listed. If yours does something they don't, say what in the PR.
+- A tool that does the same job as one already listed (most often another token-price or GPU-price calculator), unless your PR shows why it should replace that one. See "One tool per job" under [Community Tools](README.md#community-tools).
 - Calculators that only price your own models, and stores or resellers of AI accounts or API credits
 
 ## How to contribute

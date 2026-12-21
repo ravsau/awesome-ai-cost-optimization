@@ -406,6 +406,8 @@ Other curated lists adjacent to this one. Pull from them for deeper coverage of 
 
 Tools submitted by the community via PR land here first. An entry gets promoted into the curated sections above once it proves out — real adoption, active maintenance, numbers people can verify. Same bar as everything else: it must help someone cut or measure AI spend.
 
+**One tool per job.** If your tool does the same job as one already listed, name that tool in your PR and show why yours should replace it. What counts: fresher or broader data, open data or code, free to use without a signup, or the listed tool is dead or out of date. Design and small extra features don't count. If yours is better, we add it and remove the old one. If the PR doesn't make the comparison, we close it, and you're welcome to try again.
+
 - [traceAI](https://github.com/future-agi/traceAI) - OpenTelemetry-native tracing for LLM and agent apps with 50+ framework integrations; captures token and cost per span.
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Eval framework with 50+ metrics, LLM-as-Judge, and guardrail scanners; use to qualify cheaper models against your workload.
 - [FerryAPI](https://www.ferryapi.io/) - OpenAI-compatible gateway with prepaid billing, customer API keys, and usage records. <!-- BROKEN LINK: 410 Gone, checked 2026-12-21 -->
