@@ -645,6 +645,7 @@ Tools submitted by the community via PR land here first. An entry gets promoted 
 - [Mydentify AI Model Cost Calculator](https://mydentify.com/tools/ai-model-cost-calculator) - Compare monthly AI API costs by request volume, token sizes, and prompt caching.
 - [Slancha eval cost playbook](https://github.com/SlanchaAI/eval-cost-playbook) - Free CC BY guide to cheaper evals: adaptive stopping, subset estimation, cascaded judges, caching.
 - [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway with per-key and project spend caps and request-level cost logs.
+- [GPU Desk](https://gpudesk.in) - Rupee price per GPU-hour at 23 providers, India and abroad, read every 6 hours, cheapest first; CC BY CSV.
 
 ---
 
