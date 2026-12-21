@@ -649,6 +649,7 @@ Tools submitted by the community via PR land here first. An entry gets promoted 
 - [gpucompare.com](https://gpucompare.com) - Cloud GPU prices from 29 providers, refreshed every 5 minutes; full-bill estimator and MCP server. Operated by Sesterce.
 - [LLM Price Index](https://truescaleai.ai/llm-price-index) - Monthly standard API prices for 24 models from 6 providers, with cost per 1,000 typical requests; CSV/JSON, CC BY 4.0.
 - [Facet GPU server calculator](https://facetcompute.com/gpu-calculator/buy-or-rent/) - Compares buying and renting a GPU server, including running costs and delayed billing.
+- [LLM Cost](https://llmcost.tech) - Free LLM API price calculator with open JSON data (CC BY 4.0); every price links to its official source.
 
 ---
 
