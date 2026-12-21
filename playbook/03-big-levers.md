@@ -55,6 +55,18 @@ Every provider sells it; whether it pays off depends on your traffic shape. Eval
 - [Vertex AI Provisioned Throughput](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/provisioned-throughput) — GSUs: 3-month ~11% and 1-year ~26% off the 1-month rate ([pricing](https://cloud.google.com/vertex-ai/generative-ai/pricing)). Non-cancelable, but GSUs can move to newer models mid-term.
 - [FinOps Foundation: GenAI capacity options](https://www.finops.org/wg/genai-capacity-options/) — cross-provider decision framework.
 
-Rules: break-even ≈ the discount ratio (26% off needs ~74%+ sustained utilization); commit to baseload, spill bursts to pay-as-you-go; use-it-or-lose-it is per minute/15-min window, not per month; check model lock — OpenAI and Anthropic bind to a model snapshot, Vertex doesn't. Cloud-contract angle: Azure OpenAI burns MACC; Bedrock-in-EDP is negotiated; GCP CUDs don't cover Gemini inference.
+**Cloud-contract angle** (where AI spend meets your existing enterprise commit):
+
+- Azure OpenAI consumption counts toward [MACC](https://learn.microsoft.com/en-us/marketplace/azure-consumption-commitment-benefit) drawdown.
+- Bedrock can count toward an AWS EDP/PPA, but AI-service inclusion is negotiated, not automatic.
+- GCP CUDs do not cover Gemini token inference — Provisioned Throughput is the only commit vehicle there.
+- Buying model providers through cloud marketplaces (Claude via AWS Marketplace, etc.) can burn down existing commits; drawdown caps are contract-specific.
+
+**Decision rules:**
+
+1. Break-even is the discount ratio: a 26% discount needs roughly ≥74% sustained utilization to beat the shorter term.
+2. Commit to your baseload (P50 traffic), let overflow spill to pay-as-you-go — all three capacity programs overflow gracefully.
+3. Use-it-or-lose-it is per minute or per 15-minute window, not per month — spiky traffic wastes committed capacity even when monthly totals look fine.
+4. Check model lock before signing: OpenAI Scale Tier and Anthropic Priority Tier bind to a model snapshot; a mid-term model release can strand you. Vertex GSUs can move.
 
 Next: [Culture →](04-culture.md)

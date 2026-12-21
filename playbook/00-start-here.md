@@ -9,6 +9,7 @@ The order:
 3. [Big levers](03-big-levers.md) — routing, self-hosting, distillation, commitments. Weeks of work; each has a break-even line.
 4. [Culture](04-culture.md) — what keeps fixes from regressing.
 5. [Audit checklist](05-audit-checklist.md) — 15 questions, run quarterly.
+6. [Patterns and snippets](06-snippets.md) — copy-paste code for the above.
 
 Two rules that outlast any price table:
 
