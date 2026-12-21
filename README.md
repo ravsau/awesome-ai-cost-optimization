@@ -201,7 +201,7 @@ Open-weight options for tasks that don't need a frontier API, and for self-hosti
 - [Llama](https://llama.meta.com/) - Meta's open source model family.
 - [Mistral](https://mistral.ai/) - European open source models, strong multilingual.
 - [DeepSeek](https://github.com/deepseek-ai) - Cost-efficient open models; DeepSeek-V3 was trained for ~$5.6M total — the upper bound on what "frontier" actually has to cost.
-- [LMSYS Chatbot Arena](https://chat.lmsys.org/) - Crowdsourced rankings; find where open source matches proprietary.
+- [LMSYS Chatbot Arena](https://chat.lmsys.org/) - Crowdsourced rankings; find where open source matches proprietary. <!-- BROKEN LINK: domain no longer resolves, checked 2026-12-21 -->
 
 ## Self-Hosting and Serving Infrastructure
 
@@ -379,7 +379,7 @@ Side-by-side cost comparisons and calculators.
 - [Bedrock Pricing](https://aws.amazon.com/bedrock/pricing/) - AWS Bedrock model pricing.
 - [Together AI Pricing](https://www.together.ai/pricing) - Open source model hosting pricing.
 - [Groq Pricing](https://groq.com/pricing/) - Fast inference pricing.
-- [TinyTools AI Cost Calculator](https://tinytools-smoky.vercel.app/ai-cost-calculator/) - Free browser-based calculator, no signup, runs client-side.
+- [TinyTools AI Cost Calculator](https://tinytools-smoky.vercel.app/ai-cost-calculator/) - Free browser-based calculator, no signup, runs client-side. <!-- BROKEN LINK: 404, checked 2026-12-21 -->
 
 ## Patterns and Snippets
 
@@ -579,7 +579,7 @@ Publications directly about AI cost. Verified live as of June 2026.
 - [LLMLingua: Innovating LLM efficiency with prompt compression](https://www.microsoft.com/en-us/research/blog/llmlingua-innovating-llm-efficiency-with-prompt-compression/) - Microsoft Research. 20x compression with minimal accuracy loss.
 - [Is Fine-Tuning Still Valuable?](https://hamel.dev/blog/posts/fine_tuning_valuable.html) - Hamel Husain. Fine-tune only after evals + prompting hit a wall.
 - [DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437) - 671B-param frontier model trained for $5.576M. The upper bound on what "frontier" has to cost.
-- [RAG vs long context: a 2026 decision framework](https://open-techstack.com/blog/rag-vs-long-context-2026/) - RAG is up to ~267× cheaper per query at scale, but its fixed costs exceed long-context token costs for small internal tools.
+- [RAG vs long context: a 2026 decision framework](https://open-techstack.com/blog/rag-vs-long-context-2026/) - RAG is up to ~267× cheaper per query at scale, but its fixed costs exceed long-context token costs for small internal tools. <!-- BROKEN LINK: 404, checked 2026-12-21 -->
 - [The Economics of $20K/month AI Agents](https://medium.com/@mcunningham1440/the-economics-of-openais-20000-month-ai-agents-26b329f301c4) - Daily rate analysis of always-on agents.
 - [The True Cost of AI Agents: Hourly Pricing](https://retool.com/blog/cost-of-ai-agents-hourly-pricing-model) - Retool's agent cost framework.
 
@@ -630,7 +630,7 @@ Tools submitted by the community via PR land here first. An entry gets promoted 
 
 - [traceAI](https://github.com/future-agi/traceAI) - OpenTelemetry-native tracing for LLM and agent apps with 50+ framework integrations; captures token and cost per span.
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Eval framework with 50+ metrics, LLM-as-Judge, and guardrail scanners; use to qualify cheaper models against your workload.
-- [FerryAPI](https://www.ferryapi.io/) - OpenAI-compatible gateway with prepaid billing, customer API keys, and usage records.
+- [FerryAPI](https://www.ferryapi.io/) - OpenAI-compatible gateway with prepaid billing, customer API keys, and usage records. <!-- BROKEN LINK: 410 Gone, checked 2026-12-21 -->
 - [LegacyDoc LLM Cost Regression Checker](https://www.romanticode.com/tools/llm-cost-regression-checker/) - Browser-based checker for spotting LLM cost regressions before coding-agent workflows scale.
 - [QuotaFlow](https://quotaflow.ai/) - Governed AI quota pooling to reduce wasted subscribed capacity.
 - [llmtrim](https://github.com/fkiene/llmtrim) - Local proxy that compresses prompts, tool outputs, and replies before they reach the LLM to cut cost per token; quality-gated so any step that does not save is reverted. Measured -31% input and -74% output tokens across 112 live A/B cases.
