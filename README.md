@@ -55,6 +55,7 @@ The short version — what to do, in what order:
 - [Articles, Papers, and Talks](#articles-papers-and-talks)
 - [Related Lists](#related-lists)
 - [Community Tools](#community-tools)
+- [Calculators and Price Trackers](#calculators-and-price-trackers)
 
 ---
 
@@ -406,8 +407,6 @@ Other curated lists adjacent to this one. Pull from them for deeper coverage of 
 
 Tools submitted by the community via PR land here first. An entry gets promoted into the curated sections above once it proves out — real adoption, active maintenance, numbers people can verify. Same bar as everything else: it must help someone cut or measure AI spend.
 
-**One tool per job.** If your tool does the same job as one already listed, name that tool in your PR and show why yours should replace it. What counts: fresher or broader data, open data or code, free to use without a signup, or the listed tool is dead or out of date. Design and small extra features don't count. If yours is better, we add it and remove the old one. If the PR doesn't make the comparison, we close it, and you're welcome to try again.
-
 - [traceAI](https://github.com/future-agi/traceAI) - OpenTelemetry-native tracing for LLM and agent apps with 50+ framework integrations; captures token and cost per span.
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Eval framework with 50+ metrics, LLM-as-Judge, and guardrail scanners; use to qualify cheaper models against your workload.
 - [FerryAPI](https://www.ferryapi.io/) - OpenAI-compatible gateway with prepaid billing, customer API keys, and usage records. <!-- BROKEN LINK: 410 Gone, checked 2026-12-21 -->
@@ -415,21 +414,31 @@ Tools submitted by the community via PR land here first. An entry gets promoted 
 - [QuotaFlow](https://quotaflow.ai/) - Governed AI quota pooling to reduce wasted subscribed capacity.
 - [llmtrim](https://github.com/fkiene/llmtrim) - Local proxy that compresses prompts, tool outputs, and replies before they reach the LLM to cut cost per token; quality-gated so any step that does not save is reverted. Measured -31% input and -74% output tokens across 112 live A/B cases.
 - [CostGoat](https://costgoat.com) - Desktop app that tracks AI and cloud spend from the menubar, with alerts before credits or quotas run out
-- [AICostBudget AI API Pricing Dataset](https://github.com/aicostbudget/ai-api-pricing-data) - Source-linked JSON/CSV model pricing data for cost estimation and spend analysis.
-- [GrabGPU](https://grabgpu.com/) - Cloud GPU prices with live stock from 22 providers, updated every hour; find the cheapest GPU in stock.
-- [Modelglass](https://modelglass.com.au) - Sourced pricing and capability registry across LLM/image/video/audio; find the cheapest model that clears your capability bar.
 - [fitcheck](https://github.com/SIDDARTHAREDDY8/fitcheck) - Know before you rent the GPUs: KV-cache-aware VRAM planner that stops over-provisioned inference spend before it starts
-- [Lantern Works](https://thelanternworks.com/?ref=awesome) - Free GPU rental price comparison (157 rates, 25 vendors) with source links; JSON feed and MCP server.
+- [Slancha eval cost playbook](https://github.com/SlanchaAI/eval-cost-playbook) - Free CC BY guide to cheaper evals: adaptive stopping, subset estimation, cascaded judges, caching.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway with per-key and project spend caps and request-level cost logs.
+
+## Calculators and Price Trackers
+
+Community-submitted too. Overlap is fine here: free to use and up to date is enough. Dead or out-of-date ones get removed.
+
+**Model and token prices:**
+
+- [AICostBudget AI API Pricing Dataset](https://github.com/aicostbudget/ai-api-pricing-data) - Source-linked JSON/CSV model pricing data for cost estimation and spend analysis.
+- [Modelglass](https://modelglass.com.au) - Sourced pricing and capability registry across LLM/image/video/audio; find the cheapest model that clears your capability bar.
 - [European LLM Price Index](https://standardcompute.com/european-llm-price-index) - Per-provider token prices for 20 models, European endpoints marked, cheapest European option where one exists; JSON download.
 - [Model Ruler — Agent Loop Cost Calculator](https://modelruler.dev/use/agent-loop-cost-calculator/) - Free, formula-based cost-per-successful-task calculator using loop depth, tokens, and task success rate.
 - [Mydentify AI Model Cost Calculator](https://mydentify.com/tools/ai-model-cost-calculator) - Compare monthly AI API costs by request volume, token sizes, and prompt caching.
-- [Slancha eval cost playbook](https://github.com/SlanchaAI/eval-cost-playbook) - Free CC BY guide to cheaper evals: adaptive stopping, subset estimation, cascaded judges, caching.
-- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway with per-key and project spend caps and request-level cost logs.
+- [LLM Price Index](https://truescaleai.ai/llm-price-index) - Monthly standard API prices for 24 models from 6 providers, with cost per 1,000 typical requests; CSV/JSON, CC BY 4.0.
+- [LLM Cost](https://llmcost.tech) - Free LLM API price calculator with open JSON data (CC BY 4.0); every price links to its official source.
+
+**GPU prices:**
+
+- [GrabGPU](https://grabgpu.com/) - Cloud GPU prices with live stock from 22 providers, updated every hour; find the cheapest GPU in stock.
+- [Lantern Works](https://thelanternworks.com/?ref=awesome) - Free GPU rental price comparison (157 rates, 25 vendors) with source links; JSON feed and MCP server.
 - [GPU Desk](https://gpudesk.in) - Rupee price per GPU-hour at 23 providers, India and abroad, read every 6 hours, cheapest first; CC BY CSV.
 - [gpucompare.com](https://gpucompare.com) - Cloud GPU prices from 29 providers, refreshed every 5 minutes; full-bill estimator and MCP server. Operated by Sesterce.
-- [LLM Price Index](https://truescaleai.ai/llm-price-index) - Monthly standard API prices for 24 models from 6 providers, with cost per 1,000 typical requests; CSV/JSON, CC BY 4.0.
 - [Facet GPU server calculator](https://facetcompute.com/gpu-calculator/buy-or-rent/) - Compares buying and renting a GPU server, including running costs and delayed billing.
-- [LLM Cost](https://llmcost.tech) - Free LLM API price calculator with open JSON data (CC BY 4.0); every price links to its official source.
 
 ---
 
