@@ -431,6 +431,7 @@ Community-submitted too. Overlap is fine here: free to use and up to date is eno
 - [Mydentify AI Model Cost Calculator](https://mydentify.com/tools/ai-model-cost-calculator) - Compare monthly AI API costs by request volume, token sizes, and prompt caching.
 - [LLM Price Index](https://truescaleai.ai/llm-price-index) - Monthly standard API prices for 24 models from 6 providers, with cost per 1,000 typical requests; CSV/JSON, CC BY 4.0.
 - [LLM Cost](https://llmcost.tech) - Free LLM API price calculator with open JSON data (CC BY 4.0); every price links to its official source.
+- [SubLens](https://sublens.burts.ai/en/ai-monthly-cost-calculator/) - Compares monthly API costs across providers and shows how shorter answers change output charges.
 
 **GPU prices:**
 
