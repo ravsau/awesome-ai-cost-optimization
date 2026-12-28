@@ -439,6 +439,7 @@ Community-submitted too. Overlap is fine here: free to use and up to date is eno
 - [GPU Desk](https://gpudesk.in) - Rupee price per GPU-hour at 23 providers, India and abroad, read every 6 hours, cheapest first; CC BY CSV.
 - [gpucompare.com](https://gpucompare.com) - Cloud GPU prices from 29 providers, refreshed every 5 minutes; full-bill estimator and MCP server. Operated by Sesterce.
 - [Facet GPU server calculator](https://facetcompute.com/gpu-calculator/buy-or-rent/) - Compares buying and renting a GPU server, including running costs and delayed billing.
+- [CloudGPUCalc](https://cloudgpucalc.com/) - Compare hourly rates per GPU and estimate full node costs using card counts from seven providers.
 
 ---
 
