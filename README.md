@@ -440,6 +440,10 @@ Community-submitted too. Overlap is fine here: free to use and up to date is eno
 - [gpucompare.com](https://gpucompare.com) - Cloud GPU prices from 29 providers, refreshed every 5 minutes; full-bill estimator and MCP server. Operated by Sesterce.
 - [Facet GPU server calculator](https://facetcompute.com/gpu-calculator/buy-or-rent/) - Compares buying and renting a GPU server, including running costs and delayed billing.
 
+**Local inference:**
+
+- [AnonArk PC cost calculator](https://anonark.com/blog/best-mini-pcs-running-local-ai-models-2026#job-cost) - Compare two PCs by hardware and electricity cost per 1,000 correct, on-time answers.
+
 ---
 
 ## Contributing
