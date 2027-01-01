@@ -417,6 +417,7 @@ Tools submitted by the community via PR land here first. An entry gets promoted 
 - [fitcheck](https://github.com/SIDDARTHAREDDY8/fitcheck) - Know before you rent the GPUs: KV-cache-aware VRAM planner that stops over-provisioned inference spend before it starts
 - [Slancha eval cost playbook](https://github.com/SlanchaAI/eval-cost-playbook) - Free CC BY guide to cheaper evals: adaptive stopping, subset estimation, cascaded judges, caching.
 - [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway with per-key and project spend caps and request-level cost logs.
+- [prompt-cache-bench](https://github.com/InfronAI/prompt-cache-bench) - Compares paired requests to show how provider routing affects cache reads, cost, and time to first token.
 
 ## Calculators and Price Trackers
 
